@@ -1,0 +1,29 @@
+/* Basic custom styles for Recipe Finder */
+
+body {
+  background-color: #fafafa;
+}
+
+.gradient-hero {
+  background: linear-gradient(180deg, #ffffff 0%, #f7f7f7 100%);
+}
+
+.category-card img {
+  height: 140px;
+  object-fit: cover;
+}
+
+.meal-card img {
+  height: 180px;
+  object-fit: cover;
+}
+
+.favorite-toggle {
+  cursor: pointer;
+}
+
+.placeholder-text {
+  color: #6c757d;
+}
+
+
